@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Chess</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="app-interface">
+        
+        <aside class="sidebar player-panel">
+            <div class="panel-section black-player-stats">
+                <h3>Black Player</h3>
+                <div id="blackCaptured" class="captured-tray" aria-label="Captured black pieces"></div>
+            </div>
+            
+            <div class="panel-section white-player-stats">
+                <h3>White Player</h3>
+                <div id="whiteCaptured" class="captured-tray" aria-label="Captured white pieces"></div>
+            </div>
+
+            <button id="restartBtn" class="control-btn" aria-label="Reset Match">RESET MATCH 🔁</button>
+        </aside>
+
+        <main class="gameplay-arena">
+            <header class="match-header">
+                <h1>Classic Chess</h1>
+                <div id="status" class="status-banner" aria-live="polite">WHITE PLAYER'S TURN ⚪</div>
+            </header>
+
+            <div class="board-shroud">
+                <div id="chessboard" role="grid" aria-label="Chessboard Matrix"></div>
+            </div>
+        </main>
+
+        <aside class="sidebar history-panel">
+            <h3>Move History</h3>
+            <div class="ledger-scroll-zone">
+                <ol id="moveLog" class="move-history-list"></ol>
+            </div>
+        </aside>
+
+    </div>
+
+    <div id="promotionModal" class="modal-shroud" role="dialog" aria-hidden="true">
+        <div class="modal-box">
+            <h2>Select Promotion Piece</h2>
+            <div class="promotion-options-row">
+                <button data-piece="Q" aria-label="Promote to Queen"><img id="promo-q" src="" alt="Queen"></button>
+                <button data-piece="R" aria-label="Promote to Rook"><img id="promo-r" src="" alt="Rook"></button>
+                <button data-piece="B" aria-label="Promote to Bishop"><img id="promo-b" src="" alt="Bishop"></button>
+                <button data-piece="N" aria-label="Promote to Knight"><img id="promo-knight" src="" alt="Knight"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
